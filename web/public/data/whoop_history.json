@@ -4002,12 +4002,12 @@
   },
   {
     "date": "2026-11-29",
-    "recovery": 9,
-    "hrv": 19,
-    "restingHr": 75,
-    "sleepMs": 19467990,
+    "recovery": 10,
+    "hrv": 23,
+    "restingHr": 74,
+    "sleepMs": 21148130,
     "sleepPerformance": 36,
-    "strain": 0.3,
+    "strain": 4.0,
     "weightKg": 67.59,
     "weightLbs": 149.0
   }
