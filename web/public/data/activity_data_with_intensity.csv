@@ -1,4 +1,5 @@
 start_date_local_formatted,name,sport_type,distance (miles),moving_time (minutes),pace (min_per_mile),pace_formatted,elevation_gain (feet),average_heartrate,max_heartrate,hr_ratio (0-1),hr_zone (1-5),zone_1_time_minutes,zone_2_time_minutes,zone_3_time_minutes,zone_4_time_minutes,zone_5_time_minutes,trimp (score),id
+"Nov 28, 2026 10:52 PM",Night Activity,Activity,0.0,34.9827,,,0.0,96,126,0.295231,1,34.9827,0.0,0.0,0.0,0.0,18.205,f8e370f3-86ca-4e7a-979d-ff66b2c67ded
 "Nov 28, 2026 10:10 PM",Night Activity,Activity,0.0,25.9828,,,0.0,91,121,0.257381,1,25.9828,0.0,0.0,0.0,0.0,10.9617,f1bb67ed-43f5-4492-bc55-045d8ed45e6a
 "Nov 28, 2026 09:34 PM",Night Activity,Activity,0.0,13.983,,,0.0,91,115,0.257381,1,13.983,0.0,0.0,0.0,0.0,5.8992,236ba528-3280-4a7d-a5ee-1535f0e2df5b
 "Nov 28, 2026 07:55 PM",Evening Activity,Activity,0.0,18.983,,,0.0,95,118,0.287661,1,18.983,0.0,0.0,0.0,0.0,9.4866,c19d908d-8e28-483c-a766-30037fb4d9fe
