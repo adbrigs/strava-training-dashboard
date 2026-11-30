@@ -4013,6 +4013,12 @@
   },
   {
     "date": "2026-11-30",
+    "recovery": 64,
+    "hrv": 61,
+    "restingHr": 54,
+    "sleepMs": 24128590,
+    "sleepPerformance": 77,
+    "strain": 0.1,
     "weightKg": 67.59,
     "weightLbs": 149.0
   }
