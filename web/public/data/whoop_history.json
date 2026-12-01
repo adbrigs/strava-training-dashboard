@@ -4018,12 +4018,18 @@
     "restingHr": 54,
     "sleepMs": 24128590,
     "sleepPerformance": 77,
-    "strain": 13.0,
+    "strain": 13.1,
     "weightKg": 67.59,
     "weightLbs": 149.0
   },
   {
     "date": "2026-12-01",
+    "recovery": 42,
+    "hrv": 47,
+    "restingHr": 54,
+    "sleepMs": 23433510,
+    "sleepPerformance": 73,
+    "strain": 0.1,
     "weightKg": 67.59,
     "weightLbs": 149.0
   }
