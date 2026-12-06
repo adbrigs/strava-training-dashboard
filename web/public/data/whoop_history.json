@@ -4073,7 +4073,12 @@
     "restingHr": 56,
     "sleepMs": 31060830,
     "sleepPerformance": 80,
-    "strain": 13.5,
+    "strain": 15.4,
+    "weightKg": 67.4,
+    "weightLbs": 148.6
+  },
+  {
+    "date": "2026-12-06",
     "weightKg": 67.4,
     "weightLbs": 148.6
   }
