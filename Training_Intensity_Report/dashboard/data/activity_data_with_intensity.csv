@@ -1,4 +1,5 @@
 start_date_local_formatted,name,sport_type,distance (miles),moving_time (minutes),pace (min_per_mile),pace_formatted,elevation_gain (feet),average_heartrate,max_heartrate,hr_ratio (0-1),hr_zone (1-5),zone_1_time_minutes,zone_2_time_minutes,zone_3_time_minutes,zone_4_time_minutes,zone_5_time_minutes,trimp (score),id
+"Dec 12, 2026 12:56 PM",Lunch Run,Run,0.0,2.6035,,,0.0,131,145,0.560182,1,1.45,1.15,0.0,0.0,0.0,4.2756,4814e4ea-ceb0-4da9-8b90-3e1fc6786665
 "Dec 12, 2026 12:14 PM",Lunch Walk,Walk,0.0,17.983,,,0.0,103,147,0.348221,1,16.9497,1.0333,0.0,0.0,0.0,12.2202,54e92774-bd89-40b6-a5c8-532238e56337
 "Dec 11, 2026 04:23 PM",Afternoon Weight Training,WeightTraining,0.0,49.3834,,,0.0,102,142,0.340651,1,49.1325,0.25,0.0,0.0,0.0,32.355,e3058b29-ebd1-4aa9-ab51-0e7f2e8d93e5
 "Dec 10, 2026 10:37 PM",Night Walk,Walk,0.0,18.983,,,0.0,110,122,0.401211,1,18.983,0.0,0.0,0.0,0.0,16.4546,c7efea40-ab0d-4752-9edc-8af2c6e36cb8
