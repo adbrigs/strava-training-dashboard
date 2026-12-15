@@ -4178,12 +4178,12 @@
   },
   {
     "date": "2026-12-15",
-    "recovery": 33,
-    "hrv": 53,
-    "restingHr": 54,
-    "sleepMs": 15386210,
-    "sleepPerformance": 44,
-    "strain": 0.0,
+    "recovery": 50,
+    "hrv": 54,
+    "restingHr": 55,
+    "sleepMs": 20392140,
+    "sleepPerformance": 67,
+    "strain": 1.3,
     "weightKg": 67.4,
     "weightLbs": 148.6
   }
